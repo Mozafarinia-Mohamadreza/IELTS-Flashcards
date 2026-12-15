@@ -49,6 +49,17 @@ The goal of this project is to provide a practical and customizable learning env
 - English learners preparing for higher education.
 - Students aiming to improve their academic vocabulary and language proficiency.
 
+## Application Screenshots
+
+### Main Interface
+![Main Interface](screenshots/main-interface.png)
+
+### Add Vocabulary
+![Add Vocabulary](screenshots/add-vocabulary.png)
+
+### Dark Mode
+![Dark Mode](screenshots/dark-mode.png)
+
 ## Disclaimer
 
 This is an independent educational project and is not affiliated with, endorsed by, or officially associated with the publishers or authors of the referenced books.
