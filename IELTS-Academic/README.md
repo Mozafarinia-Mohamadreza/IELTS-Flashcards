@@ -20,6 +20,25 @@ The vocabulary collection includes words from the following learning resources:
 - **Dark and Light Modes:** Switch between dark and light themes according to your preference.
 - **Windows Support:** Designed for use on Windows operating systems.
 
+## Installation and Execution (Windows)
+
+To build and run the application on Windows:
+
+1. Download or clone the repository.
+2. Navigate to the `IELTS-Academic` folder.
+3. Double-click the `build_flashcards_exe.bat` file to start the build process.
+4. Wait for the build process to complete.
+
+After successful execution, the standalone application will be generated in the `dist` folder with the following filename:
+
+```text
+dist/
+└── Flashcards.exe
+```
+
+You can then run the application by double-clicking `Flashcards.exe`.
+
+**Note:** Run the `.bat` file whenever you need to rebuild the executable.
 ## Purpose
 
 The goal of this project is to provide a practical and customizable learning environment for IELTS Academic candidates. It combines vocabulary building, active recall, and spaced repetition to support more effective and consistent English learning.
