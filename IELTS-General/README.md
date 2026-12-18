@@ -51,7 +51,7 @@ dist/
 └── Picturecards.exe
 ```
 
-You can then run the application by double-clicking `Flashcards.exe`.
+You can then run the application by double-clicking `Picturecards.exe`.
 
 **Note:** Run the `.bat` file whenever you need to rebuild the executable.
 
